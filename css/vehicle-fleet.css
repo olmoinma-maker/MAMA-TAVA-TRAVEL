@@ -1,0 +1,432 @@
+/* ============================================================
+   FLEET SHOWCASE — Catálogo de Vehículos Premium
+   Mama Tava Travel · Transporte Privado
+   ============================================================ */
+
+/* ── Section ────────────────────────────────────────────── */
+.fleet-section {
+  background: #060d18;
+  padding: clamp(72px, 9vw, 120px) 0 clamp(72px, 8vw, 100px);
+  position: relative;
+}
+
+.fleet-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 60px);
+}
+
+.fleet-header {
+  margin-bottom: clamp(36px, 4vw, 56px);
+}
+
+.fleet-header .titulo-principal {
+  color: #FFFFFF;
+}
+
+/* ── Intelligent Selector Bar ───────────────────────────── */
+.fleet-selector-bar {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(131,193,198,0.16);
+  border-radius: 16px;
+  padding: clamp(16px, 2.5vw, 28px) clamp(16px, 3vw, 32px);
+  margin-bottom: clamp(32px, 4vw, 52px);
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(12px, 2vw, 24px);
+  flex-wrap: wrap;
+}
+
+.fleet-selector-bar .selector-label {
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(131,193,198,0.75);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.fleet-selector-bar .selector-field {
+  flex: 1;
+  min-width: 160px;
+}
+
+.fleet-selector-bar select {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(131,193,198,0.25);
+  border-radius: 9px;
+  color: rgba(255,255,255,0.85);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 0.875rem;
+  padding: 11px 14px;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2383C1C6' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+.fleet-selector-bar select:focus {
+  outline: none;
+  border-color: rgba(131,193,198,0.55);
+  background-color: rgba(131,193,198,0.06);
+}
+
+.fleet-selector-bar select option {
+  background: #0e1827;
+  color: #fff;
+}
+
+.fleet-selector-bar .selector-btn {
+  flex-shrink: 0;
+  padding: 11px 28px;
+  background: rgba(131,193,198,0.10);
+  border: 1px solid rgba(131,193,198,0.40);
+  border-radius: 9999px;
+  color: #fff;
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: 0.62rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s, transform 0.2s;
+  white-space: nowrap;
+  align-self: flex-end;
+  margin-bottom: 0;
+}
+
+.fleet-selector-bar .selector-btn:hover {
+  background: rgba(131,193,198,0.20);
+  border-color: rgba(131,193,198,0.65);
+  transform: translateY(-2px);
+}
+
+/* Recommendation result badge */
+.fleet-recommendation {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  background: rgba(131,193,198,0.10);
+  border: 1px solid rgba(131,193,198,0.30);
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: clamp(16px, 2vw, 24px);
+  width: fit-content;
+}
+
+.fleet-recommendation.visible { display: flex; }
+
+.fleet-recommendation strong {
+  font-family: 'Bangond', Georgia, serif;
+  font-size: 1rem;
+  color: #83C1C6;
+  line-height: 1;
+}
+
+.fleet-recommendation-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #83C1C6;
+  flex-shrink: 0;
+  animation: fleet-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes fleet-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.7); }
+}
+
+/* ── Main Showcase: image + info side by side ────────────── */
+.fleet-showcase {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(131,193,198,0.10);
+  margin-bottom: 6px;
+  min-height: 400px;
+}
+
+/* ── Image panel (LEFT) ─────────────────────────────────── */
+.fleet-image-panel {
+  position: relative;
+  background: #0a1525;
+  overflow: hidden;
+  /* Exact 16:9 ratio matches photo dimensions (5504×3072) */
+  aspect-ratio: 16 / 9;
+}
+
+.fleet-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fleet-slide.active { opacity: 1; }
+
+.fleet-slide img {
+  width: 100%;
+  height: 100%;
+  /* object-fit: contain ensures NO cropping — full car always visible */
+  object-fit: contain;
+  display: block;
+}
+
+/* ── Info panel (RIGHT) ─────────────────────────────────── */
+.fleet-info-panel {
+  background: linear-gradient(
+    160deg,
+    rgba(131,193,198,0.06) 0%,
+    rgba(6,13,24,0.95) 60%
+  );
+  border-left: 1px solid rgba(131,193,198,0.12);
+  padding: clamp(28px, 4vw, 52px) clamp(22px, 3vw, 42px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ghost number watermark */
+.fleet-info-panel::before {
+  content: attr(data-num);
+  position: absolute;
+  top: -0.12em;
+  right: -0.06em;
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: clamp(80px, 14vw, 160px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(131,193,198,0.08);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Vehicle info items */
+.fleet-vehicle-info {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  animation: fleetSlideUp 0.45s cubic-bezier(0.25, 0, 0, 1) forwards;
+}
+
+.fleet-vehicle-info.active { display: flex; }
+
+@keyframes fleetSlideUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fvi-num {
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: clamp(0.65rem, 1vw, 0.8rem);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #83C1C6;
+  margin-bottom: clamp(10px, 1.5vw, 16px);
+  display: block;
+}
+
+.fvi-name {
+  font-family: 'Bangond', Georgia, serif;
+  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  line-height: 0.90;
+  color: #FFFFFF;
+  margin: 0 0 clamp(8px, 1.2vw, 14px);
+}
+
+.fvi-cap {
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: clamp(0.60rem, 0.9vw, 0.72rem);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(131,193,198,0.70);
+  margin-bottom: clamp(14px, 2vw, 22px);
+  display: block;
+}
+
+.fvi-divider {
+  width: 36px;
+  height: 1px;
+  background: rgba(131,193,198,0.30);
+  margin-bottom: clamp(14px, 2vw, 22px);
+}
+
+.fvi-desc {
+  font-size: clamp(0.80rem, 1.15vw, 0.92rem);
+  line-height: 1.72;
+  color: rgba(255,255,255,0.58);
+  margin: 0 0 clamp(22px, 3vw, 36px);
+}
+
+.fvi-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 26px;
+  background: transparent;
+  border: 1px solid rgba(131,193,198,0.42);
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+  align-self: flex-start;
+}
+
+.fvi-cta svg {
+  transition: transform 0.25s;
+}
+
+.fvi-cta:hover {
+  background: rgba(131,193,198,0.13);
+  border-color: rgba(131,193,198,0.70);
+  transform: translateY(-2px);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.fvi-cta:hover svg { transform: translateX(3px); }
+
+/* Dimmed (filtered out) state */
+.fleet-vehicle-info.dimmed .fvi-name,
+.fleet-vehicle-info.dimmed .fvi-desc {
+  opacity: 0.38;
+}
+
+/* ── Thumbnail strip ─────────────────────────────────────── */
+.fleet-thumbs {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.fleet-thumb {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #0a1525;
+  border: 2px solid transparent;
+  transition: border-color 0.28s;
+  /* 16:9 ratio — matches the images exactly */
+  aspect-ratio: 16 / 9;
+}
+
+.fleet-thumb img {
+  width: 100%;
+  height: 100%;
+  /* contain = full vehicle visible in thumbnail too */
+  object-fit: contain;
+  display: block;
+  transition: transform 0.45s ease;
+  will-change: transform;
+  filter: brightness(0.75) saturate(0.8);
+  transition: filter 0.3s, transform 0.45s ease;
+}
+
+.fleet-thumb:hover img {
+  transform: scale(1.04);
+  filter: brightness(0.92) saturate(1);
+}
+
+.fleet-thumb.active {
+  border-color: #83C1C6;
+}
+
+.fleet-thumb.active img {
+  filter: brightness(1) saturate(1);
+}
+
+/* Filtered-out state */
+.fleet-thumb.filtered-out {
+  opacity: 0.30;
+}
+
+.fleet-thumb.recommended {
+  border-color: #83C1C6;
+  box-shadow: 0 0 0 3px rgba(131,193,198,0.15);
+}
+
+/* Vehicle name below each thumb */
+.fleet-thumb-label {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 16px 8px 7px;
+  background: linear-gradient(to top, rgba(6,13,24,0.92) 0%, transparent 100%);
+  font-family: 'TAN Kindred', Georgia, serif;
+  font-size: clamp(0.48rem, 0.7vw, 0.62rem);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(255,255,255,0.65);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.25s;
+}
+
+.fleet-thumb.active .fleet-thumb-label { color: #83C1C6; }
+
+/* Auto-advance progress */
+.fleet-progress {
+  height: 1px;
+  background: rgba(131,193,198,0.10);
+  margin-top: 6px;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.fleet-progress-bar {
+  height: 100%;
+  background: #83C1C6;
+  width: 0%;
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .fleet-showcase {
+    grid-template-columns: 1fr;
+  }
+  .fleet-image-panel {
+    aspect-ratio: 16 / 9;
+  }
+  .fleet-info-panel {
+    border-left: none;
+    border-top: 1px solid rgba(131,193,198,0.12);
+    padding: 28px 24px;
+  }
+  .fleet-info-panel::before { display: none; }
+}
+
+@media (max-width: 640px) {
+  .fleet-thumbs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .fleet-selector-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .fleet-selector-bar .selector-btn {
+    align-self: flex-start;
+  }
+}

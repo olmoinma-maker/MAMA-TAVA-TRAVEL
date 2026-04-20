@@ -1,0 +1,82 @@
+/* ============================================================
+   Starfish Cursor — CSS
+   Importá este archivo en tu proyecto:
+   <link rel="stylesheet" href="starfish-cursor.css">
+   ============================================================ */
+
+/* Oculta el cursor nativo en toda la web */
+* {
+  cursor: none !important;
+}
+
+/* El canvas se inyecta automáticamente por el JS.
+   No necesitás crear ningún elemento HTML. */
+#starfish-cursor-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 99999;
+}
+
+/* En dispositivos táctiles (sin mouse) restauramos el cursor normal */
+@media (hover: none) and (pointer: coarse) {
+  * {
+    cursor: auto !important;
+  }
+  #starfish-cursor-canvas {
+    display: none;
+  }
+}
+
+/* ── Estilos de demo — podés borrar esto ── */
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+.demo-light {
+  background: #ece9e2;
+  padding: 80px 64px;
+}
+
+.demo-light h2 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #08161f;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.demo-light p {
+  font-size: 16px;
+  color: #556070;
+  line-height: 1.7;
+  max-width: 480px;
+  font-family: system-ui, sans-serif;
+}
+
+.demo-dark {
+  background: #08161f;
+  padding: 80px 64px;
+}
+
+.demo-dark h2 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #d0f0ec;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.demo-dark p {
+  font-size: 16px;
+  color: #5a8a88;
+  line-height: 1.7;
+  max-width: 480px;
+  font-family: system-ui, sans-serif;
+}

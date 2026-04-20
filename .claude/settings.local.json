@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"/Users/inmi/Desktop/FUENTES/Melodrama_Complete/Fonts/OTF/Melodrama-Semibold.otf\" \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/fonts/\")",
+      "Bash(cp \"/Users/inmi/Desktop/FUENTES/Melodrama_Complete/Fonts/OTF/Melodrama-Regular.otf\" \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/fonts/\")",
+      "Bash(ls *.html)",
+      "Bash(python3)",
+      "Bash(cp \"/Users/inmi/Desktop/FUENTES/bangond-font/Bangond-MA07v.otf\" \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/fonts/Bangond.otf\")",
+      "Bash(cp \"/Users/inmi/Desktop/FUENTES/TAN-Kindred/TANKINDRED-Display.otf\" \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/fonts/TANKindred-Display.otf\")",
+      "Bash(file \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/TRANSPORTE/\"*.png)",
+      "Bash(ffmpeg -version)",
+      "Bash(brew install:*)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/inmi/bin/**)",
+      "Bash(brew list:*)",
+      "Bash(python3 -c \"import cv2; print\\('cv2 ok'\\)\")",
+      "Bash(python3 -c \"import PIL; print\\('PIL ok'\\)\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); console.log\\(Object.keys\\(require\\('module'\\).builtinModules\\).length + ' builtins'\\)\")",
+      "Bash(npm list:*)",
+      "Bash(python3 -c \"import imageio; print\\('imageio ok'\\)\")",
+      "Bash(python3 -c \"import moviepy; print\\('moviepy ok'\\)\")",
+      "Bash(python3 -c \"import av; print\\('av ok'\\)\")",
+      "Bash(pip3 list:*)",
+      "Read(//usr/**)",
+      "Bash(python3 -c \"import subprocess; print\\(subprocess.run\\(['python3','-m','pip','show','imageio'],capture_output=True,text=True\\).stdout\\)\")",
+      "Bash(python3 -c \"import imageio; import imageio.plugins.ffmpeg; print\\('ffmpeg plugin ok'\\)\")",
+      "Bash(python3 -c \"import imageio_ffmpeg; print\\('imageio_ffmpeg ok'\\)\")",
+      "Bash(python3:*)",
+      "Bash(ls:*)",
+      "Bash(du -sh \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/\"*)",
+      "Bash(du -sh \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/img/\"*)",
+      "Bash(grep -v \"^img$\\\\|^TOURS$\\\\|^TRANSPORTE$\")",
+      "Bash(head -10 echo \"---\" du -sh \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/img/tours/\"*/)",
+      "Bash(head -15 echo \"---\" du -sh \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/TOURS/\"*)",
+      "Bash(grep -r \"freepik__\" \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/\"*.html)",
+      "Bash(du -sh \"/Users/inmi/Desktop/MAMA TAVA TRAVEL/TRANSPORTE/\"*)",
+      "Read(//Users/inmi/Desktop/**)",
+      "Bash(zip -r MAMA_TAVA_REPLIT.zip 'MAMA TAVA TRAVEL' --exclude 'MAMA TAVA TRAVEL/MAMA TAVA TRAVEL.zip' --exclude 'MAMA TAVA TRAVEL/img/tours/*' --exclude 'MAMA TAVA TRAVEL/img/ts-frames/*' --exclude 'MAMA TAVA TRAVEL/TOURS/*' --exclude 'MAMA TAVA TRAVEL/TRANSPORTE/*' --exclude 'MAMA TAVA TRAVEL/vfondotestimonios.mp4' --exclude 'MAMA TAVA TRAVEL/freepik__*.png' --exclude 'MAMA TAVA TRAVEL/Hawaiian*' -q)"
+    ]
+  }
+}

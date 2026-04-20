@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cotiza tu experiencia en Puerto Escondido — Tours, transporte y paquetes personalizados. Formulario rápido que genera un mensaje de WhatsApp completo.">
+  <title>Cotizar Experiencia — Mama Tava Travel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/nav-marquee.css">
+  <link rel="stylesheet" href="css/starfish-cursor.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER BAR
+     ============================================================ -->
+<header class="mh-header" id="mh-header">
+  <a href="index.html" class="mh-logo">
+    <img src="logo horizontal.png" alt="Mama Tava Travel" class="mh-logo-img">
+  </a>
+  <div class="mh-header-right">
+    <a href="quote.html" class="mh-cta-pill">Cotizar</a>
+    <button class="mh-trigger" aria-label="Abrir menú" id="mh-trigger">
+      <span class="mh-trigger-line"></span>
+      <span class="mh-trigger-line"></span>
+      <span class="mh-trigger-line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============================================================
+     FULL-SCREEN MENU OVERLAY
+     ============================================================ -->
+<nav class="mh-nav" id="mh-nav" aria-hidden="true">
+
+  <!-- Top bar inside overlay -->
+  <div class="mh-nav-top">
+    <a href="index.html" class="mh-nav-logo">
+      <img src="logo horizontal.png" alt="Mama Tava Travel">
+    </a>
+  </div>
+
+  <!-- Menu items -->
+  <ul class="mh-menu">
+
+    <!-- 01 Tours -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Tours Marinos</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Puerto Escondido</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Delfines · Tortugas</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Tours Marinos</span>
+            <!-- Duplicate for seamless loop -->
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Puerto Escondido</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Delfines · Tortugas</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Tours Marinos</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Puerto Escondido</span>
+          </div>
+        </div>
+      </div>
+      <a href="tours.html" class="mh-link">
+        <span class="mh-link-num">01</span>
+        <span class="mh-link-title">Tours</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+    <!-- 02 Transporte -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Transporte Privado</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Oaxaca · Puerto Escondido</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Traslados Premium</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Transporte Privado</span>
+            <!-- Duplicate -->
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Oaxaca · Puerto Escondido</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Traslados Premium</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Transporte Privado</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Oaxaca · Puerto Escondido</span>
+          </div>
+        </div>
+      </div>
+      <a href="transport.html" class="mh-link">
+        <span class="mh-link-num">02</span>
+        <span class="mh-link-title">Transporte</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+    <!-- 03 Paquetes -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Paquetes a Medida</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Experiencias Completas</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Todo Incluido</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Paquetes a Medida</span>
+            <!-- Duplicate -->
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Experiencias Completas</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Todo Incluido</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Paquetes a Medida</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Experiencias Completas</span>
+          </div>
+        </div>
+      </div>
+      <a href="packages.html" class="mh-link">
+        <span class="mh-link-num">03</span>
+        <span class="mh-link-title">Paquetes</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+    <!-- 04 Nosotros -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Equipo Local</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Guías Expertos</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Costa Oaxaqueña</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Equipo Local</span>
+            <!-- Duplicate -->
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Guías Expertos</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Costa Oaxaqueña</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Equipo Local</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Guías Expertos</span>
+          </div>
+        </div>
+      </div>
+      <a href="about.html" class="mh-link">
+        <span class="mh-link-num">04</span>
+        <span class="mh-link-title">Nosotros</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+    <!-- 05 FAQ -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Preguntas Frecuentes</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Resolvemos tus Dudas</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Bioluminiscencia</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Preguntas Frecuentes</span>
+            <!-- Duplicate -->
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Resolvemos tus Dudas</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Bioluminiscencia</span>
+            <img src="fotos navigation menu/146.png" alt="">
+            <span class="mh-marquee-label">Preguntas Frecuentes</span>
+            <img src="fotos navigation menu/142.png" alt="">
+            <span class="mh-marquee-label">Resolvemos tus Dudas</span>
+          </div>
+        </div>
+      </div>
+      <a href="faq.html" class="mh-link">
+        <span class="mh-link-num">05</span>
+        <span class="mh-link-title">FAQ</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+    <!-- 06 Contacto -->
+    <li class="mh-item">
+      <div class="mh-item-reveal">
+        <div class="mh-marquee">
+          <div class="mh-marquee-track">
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Hablemos</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">WhatsApp · Email</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Puerto Escondido</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">Hablemos</span>
+            <!-- Duplicate -->
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">WhatsApp · Email</span>
+            <img src="fotos navigation menu/144.png" alt="">
+            <span class="mh-marquee-label">Puerto Escondido</span>
+            <img src="fotos navigation menu/143.png" alt="">
+            <span class="mh-marquee-label">Hablemos</span>
+            <img src="fotos navigation menu/145.png" alt="">
+            <span class="mh-marquee-label">WhatsApp · Email</span>
+          </div>
+        </div>
+      </div>
+      <a href="contact.html" class="mh-link">
+        <span class="mh-link-num">06</span>
+        <span class="mh-link-title">Contacto</span>
+        <svg class="mh-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </li>
+
+  </ul><!-- /.mh-menu -->
+
+  <!-- Footer bar -->
+  <div class="mh-nav-footer">
+    <a href="https://wa.me/529541234567" class="mh-nav-wa">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      WhatsApp
+    </a>
+    <div class="mh-nav-copy">© 2025 Mama Tava Travel · Puerto Escondido, Oaxaca</div>
+  </div>
+
+</nav>
+
+<!-- QUOTE PAGE -->
+<div class="quote-page">
+  <div class="wizard">
+
+    <!-- Header -->
+    <div class="wizard__header">
+      <div class="titulo-combinado" style="align-items: center;">
+        <span class="eyebrow">Cotizador inteligente</span>
+        <h1 class="titulo-principal wizard__title">Diseña tu<br>experiencia perfecta</h1>
+      </div>
+      <p class="wizard__sub">Responde algunas preguntas y generaremos un mensaje de WhatsApp con todos los detalles de tu solicitud.</p>
+    </div>
+
+    <!-- Progress -->
+    <div class="wizard__progress">
+      <div class="progress-step active" data-step-indicator="1">
+        <div class="progress-step__dot">1</div>
+        <span class="progress-step__label">Servicio</span>
+      </div>
+      <div class="progress-step" data-step-indicator="2">
+        <div class="progress-step__dot">2</div>
+        <span class="progress-step__label">Fechas</span>
+      </div>
+      <div class="progress-step" data-step-indicator="3">
+        <div class="progress-step__dot">3</div>
+        <span class="progress-step__label">Destino</span>
+      </div>
+      <div class="progress-step" data-step-indicator="4">
+        <div class="progress-step__dot">4</div>
+        <span class="progress-step__label">Presupuesto</span>
+      </div>
+      <div class="progress-step" data-step-indicator="5">
+        <div class="progress-step__dot">5</div>
+        <span class="progress-step__label">Preferencias</span>
+      </div>
+      <div class="progress-step" data-step-indicator="6">
+        <div class="progress-step__dot">6</div>
+        <span class="progress-step__label">Datos</span>
+      </div>
+      <div class="progress-step" data-step-indicator="7">
+        <div class="progress-step__dot">✓</div>
+        <span class="progress-step__label">Resumen</span>
+      </div>
+    </div>
+
+    <!-- STEP 1: Service type -->
+    <div class="wizard__step active" data-step="1">
+      <h2 class="step-heading">¿Qué necesitas?</h2>
+      <p class="step-sub">Selecciona el tipo de servicio que te interesa</p>
+
+      <div class="option-cards" style="grid-template-columns: repeat(3,1fr);">
+        <div class="option-card" data-value="Tour o experiencia">
+          <div class="option-card__icon">🌊</div>
+          <div class="option-card__title">Tour</div>
+          <p class="option-card__desc">Delfines, bioluminiscencia, tortugas, pesca y más</p>
+        </div>
+        <div class="option-card" data-value="Transporte privado">
+          <div class="option-card__icon">🚙</div>
+          <div class="option-card__title">Transporte</div>
+          <p class="option-card__desc">Traslados, rutas y transporte privado</p>
+        </div>
+        <div class="option-card" data-value="Paquete de viaje completo">
+          <div class="option-card__icon">✈️</div>
+          <div class="option-card__title">Paquete</div>
+          <p class="option-card__desc">Viaje completo coordinado por nosotros</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2: Dates & Travelers -->
+    <div class="wizard__step" data-step="2">
+      <h2 class="step-heading">¿Cuándo y con quién?</h2>
+      <p class="step-sub">Indícanos las fechas aproximadas y el número de personas</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="q-dates">Fecha de llegada (aproximada)</label>
+          <input type="date" id="q-dates" class="form-input" placeholder="Fecha">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="q-dates-end">Fecha de salida (aproximada)</label>
+          <input type="date" id="q-dates-end" class="form-input" placeholder="Fecha fin">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="q-travelers">Número de adultos</label>
+          <select id="q-travelers" class="form-input" style="appearance:none; background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2383C1C6' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E\"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px;">
+            <option value="">Seleccionar</option>
+            <option value="1 adulto">1 adulto</option>
+            <option value="2 adultos">2 adultos</option>
+            <option value="3 adultos">3 adultos</option>
+            <option value="4–6 adultos">4–6 adultos</option>
+            <option value="7–10 adultos">7–10 adultos</option>
+            <option value="Más de 10">Más de 10</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="q-kids">Niños (opcional)</label>
+          <select id="q-kids" class="form-input" style="appearance:none; background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2383C1C6' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E\"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px;">
+            <option value="">Sin niños</option>
+            <option value="1 niño">1 niño</option>
+            <option value="2 niños">2 niños</option>
+            <option value="3+ niños">3+ niños</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3: Destination / Experience -->
+    <div class="wizard__step" data-step="3">
+      <h2 class="step-heading">¿Qué tienes en mente?</h2>
+      <p class="step-sub">Cuéntanos el destino, la experiencia o la ruta que deseas</p>
+
+      <div class="option-cards" style="grid-template-columns: repeat(3,1fr); margin-bottom: var(--s6);">
+        <div class="option-card" data-value="Tour de delfines">
+          <div class="option-card__icon">🐬</div>
+          <div class="option-card__title">Delfines</div>
+          <p class="option-card__desc">Avistamiento en mar abierto</p>
+        </div>
+        <div class="option-card" data-value="Bioluminiscencia">
+          <div class="option-card__icon">✨</div>
+          <div class="option-card__title">Bioluminiscencia</div>
+          <p class="option-card__desc">Laguna mágica nocturna</p>
+        </div>
+        <div class="option-card" data-value="Liberación de tortugas">
+          <div class="option-card__icon">🐢</div>
+          <div class="option-card__title">Tortugas</div>
+          <p class="option-card__desc">Liberación al amanecer</p>
+        </div>
+        <div class="option-card" data-value="Pesca deportiva">
+          <div class="option-card__icon">🎣</div>
+          <div class="option-card__title">Pesca</div>
+          <p class="option-card__desc">Alta mar y marlín</p>
+        </div>
+        <div class="option-card" data-value="Traslado a Puerto Escondido">
+          <div class="option-card__icon">🚙</div>
+          <div class="option-card__title">Traslado</div>
+          <p class="option-card__desc">Transporte privado</p>
+        </div>
+        <div class="option-card" data-value="Paquete completo a medida">
+          <div class="option-card__icon">🌴</div>
+          <div class="option-card__title">Lo que sea</div>
+          <p class="option-card__desc">Cuéntame abajo</p>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="q-destination">Describe con más detalle (opcional)</label>
+        <textarea id="q-destination" class="form-input" rows="3"
+          placeholder="Ej: Quiero ver delfines al amanecer y luego visitar una playa escondida..."></textarea>
+      </div>
+    </div>
+
+    <!-- STEP 4: Budget -->
+    <div class="wizard__step" data-step="4">
+      <h2 class="step-heading">¿Cuál es tu presupuesto?</h2>
+      <p class="step-sub">Esto nos ayuda a ofrecerte la mejor opción. No hay respuesta incorrecta.</p>
+
+      <div class="budget-display" id="q-budget-val">$200 – $500 USD</div>
+
+      <input type="range" id="q-budget" min="0" max="5" value="1"
+             style="width:100%; margin-bottom: var(--s4);">
+
+      <div style="display: flex; justify-content: space-between; font-size: var(--size-xs); color: var(--text-muted);">
+        <span>Hasta $200</span>
+        <span>Sin límite</span>
+      </div>
+    </div>
+
+    <!-- STEP 5: Preferences -->
+    <div class="wizard__step" data-step="5">
+      <h2 class="step-heading">¿Algo especial que debamos saber?</h2>
+      <p class="step-sub">Alergias, necesidades especiales, celebraciones, preferencias de horario...</p>
+
+      <div class="option-cards" style="grid-template-columns: repeat(2,1fr); margin-bottom: var(--s6);">
+        <div class="option-card" data-value="Celebración especial (cumpleaños, aniversario...)">
+          <div class="option-card__icon">🎉</div>
+          <div class="option-card__title">Celebración</div>
+          <p class="option-card__desc">Cumpleaños, aniversario, pedida...</p>
+        </div>
+        <div class="option-card" data-value="Primera vez en Puerto Escondido">
+          <div class="option-card__icon">🌟</div>
+          <div class="option-card__title">Primera visita</div>
+          <p class="option-card__desc">Quiero ver lo mejor de la costa</p>
+        </div>
+        <div class="option-card" data-value="Viajero con experiencia en la zona">
+          <div class="option-card__icon">🧭</div>
+          <div class="option-card__title">Ya conozco la zona</div>
+          <p class="option-card__desc">Busco experiencias nuevas</p>
+        </div>
+        <div class="option-card" data-value="Necesito opciones muy flexibles en horario">
+          <div class="option-card__icon">⏰</div>
+          <div class="option-card__title">Flexibilidad total</div>
+          <p class="option-card__desc">Horarios y fechas a definir</p>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="q-prefs">Notas adicionales</label>
+        <textarea id="q-prefs" class="form-input" rows="4"
+          placeholder="Cualquier detalle que quieras que sepamos: alergias, necesidades especiales, ideas concretas, preguntas..."></textarea>
+      </div>
+    </div>
+
+    <!-- STEP 6: Contact info -->
+    <div class="wizard__step" data-step="6">
+      <h2 class="step-heading">¿Cómo te contactamos?</h2>
+      <p class="step-sub">Datos para personalizar tu solicitud. Respuesta garantizada en menos de 24 horas.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="q-name">Nombre *</label>
+          <input type="text" id="q-name" class="form-input" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="q-phone">WhatsApp / Teléfono</label>
+          <input type="tel" id="q-phone" class="form-input" placeholder="+52 000 000 0000">
+        </div>
+      </div>
+      <div class="form-row form-row--full">
+        <div class="form-group">
+          <label class="form-label" for="q-email">Email (opcional)</label>
+          <input type="email" id="q-email" class="form-input" placeholder="tu@email.com">
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 7: Summary -->
+    <div class="wizard__step" data-step="7">
+      <div class="wizard__summary">
+        <div class="summary__title">Tu solicitud — Revisa y envía</div>
+        <div class="summary-list">
+          <!-- Populated by JS -->
+        </div>
+        <div style="margin-top: var(--s10); text-align: center;">
+          <p style="font-size: var(--size-sm); color: var(--text-muted); margin-bottom: var(--s6);">
+            Al hacer clic en "Enviar por WhatsApp", se generará un mensaje con todos los detalles
+            y se abrirá WhatsApp para que lo envíes. Normalmente respondemos en menos de 1 hora.
+          </p>
+          <button id="wizard-send-wa" class="btn btn--whatsapp btn--lg" style="width: 100%; justify-content: center;">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Enviar por WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- WIZARD NAVIGATION -->
+    <div class="wizard__nav">
+      <button class="btn btn--ghost wizard-prev" onclick="wizardPrev()" style="visibility: hidden;">
+        ← Anterior
+      </button>
+      <button class="btn btn--primary wizard-next" onclick="wizardNext()">
+        Continuar →
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============================================================
+     CINEMATIC FOOTER
+     ============================================================ -->
+<div class="footer-curtain-wrapper">
+  <footer class="cinematic-footer cinematic-footer-wrapper">
+    <div class="footer-aurora-glow"></div>
+    <div class="footer-bg-grid"></div>
+    <div class="footer-giant-text" id="footer-giant-text">MAMA TAVA</div>
+    <div class="footer-marquee-strip">
+      <div class="footer-marquee-track">
+        <div class="footer-marquee-item">
+          <span>Tours Marinos</span><span class="footer-marquee-dot">✦</span>
+          <span>Delfines &amp; Ballenas</span><span class="footer-marquee-dot">✦</span>
+          <span>Bioluminiscencia</span><span class="footer-marquee-dot">✦</span>
+          <span>Transporte Privado</span><span class="footer-marquee-dot">✦</span>
+          <span>Paquetes de Lujo</span><span class="footer-marquee-dot">✦</span>
+          <span>Puerto Escondido · Oaxaca</span><span class="footer-marquee-dot">✦</span>
+        </div>
+        <div class="footer-marquee-item">
+          <span>Tours Marinos</span><span class="footer-marquee-dot">✦</span>
+          <span>Delfines &amp; Ballenas</span><span class="footer-marquee-dot">✦</span>
+          <span>Bioluminiscencia</span><span class="footer-marquee-dot">✦</span>
+          <span>Transporte Privado</span><span class="footer-marquee-dot">✦</span>
+          <span>Paquetes de Lujo</span><span class="footer-marquee-dot">✦</span>
+          <span>Puerto Escondido · Oaxaca</span><span class="footer-marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-main-content">
+      <div class="titulo-combinado" style="align-items: center;">
+        <span class="eyebrow" style="-webkit-text-fill-color: var(--aqua); color: var(--aqua);">El Pacífico</span>
+        <h2 class="titulo-principal footer-main-heading" id="footer-heading" style="font-size: clamp(3.4rem, 8vw, 9rem);">te llama</h2>
+      </div>
+      <div class="footer-links-area" id="footer-links">
+        <div class="footer-primary-ctas">
+          <a href="quote.html" class="footer-pill footer-pill--primary magnetic-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Cotizar mi viaje
+          </a>
+          <a href="https://wa.me/529540000000?text=Hola%20Mama%20Tava%20Travel%2C%20quiero%20planear%20mi%20aventura" target="_blank" rel="noopener" class="footer-pill footer-pill--wa magnetic-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <div class="footer-nav-pills">
+          <a href="tours.html" class="footer-pill footer-pill--sm magnetic-btn">Tours</a>
+          <a href="transport.html" class="footer-pill footer-pill--sm magnetic-btn">Transporte</a>
+          <a href="packages.html" class="footer-pill footer-pill--sm magnetic-btn">Paquetes</a>
+          <a href="about.html" class="footer-pill footer-pill--sm magnetic-btn">Nosotros</a>
+          <a href="contact.html" class="footer-pill footer-pill--sm magnetic-btn">Contacto</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom-bar">
+      <div class="footer-zk-credit">Diseño y desarrollo web por <a href="https://zkmarketing.mx" target="_blank" rel="noopener">ZK Marketing</a></div>
+
+      <div class="footer-copyright">© 2026 Mama Tava Travel · Todos los derechos reservados.</div>
+      <div class="footer-pill footer-pill--badge">
+        <span class="footer-badge-text">Hecho con</span>
+        <span class="footer-heartbeat">❤</span>
+        <span class="footer-badge-text">en</span>
+        <span class="footer-badge-brand">Puerto Escondido</span>
+      </div>
+      <button class="footer-pill footer-pill--top magnetic-btn" id="footer-top-btn" aria-label="Volver arriba">
+        <svg width="17" height="17" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10l7-7m0 0l7 7m-7-7v18"/></svg>
+      </button>
+    </div>
+  </footer>
+</div>
+
+<a href="https://wa.me/529540000000?text=Hola%20Mama%20Tava%20Travel%2C%20quiero%20cotizar%20una%20experiencia"
+   target="_blank" rel="noopener" class="float-wa">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/main.js"></script>
+<script src="js/quote.js"></script>
+<script src="js/starfish-cursor.js"></script>
+<script src="js/nav-marquee.js"></script>
+</body>
+</html>
